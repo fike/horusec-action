@@ -1,4 +1,19 @@
-# Horusec Action
+# Horusec Action (Archived / Deprecated)
+
+> [!WARNING]
+> **This repository is archived and no longer maintained** (upstream Horusec is deprecated).
+>
+> Looking for a modern, zero-Docker alternative? Use **[Uirapia](https://github.com/fike/uirapia)** (`Apache-2.0`) — a single-binary Rust AppSec engine (`SAST`, `Secrets`, `Reachable SCA`, `IaC/MCP`, `SARIF 2.1.0`, `LSP` & `MCP`) that runs in milliseconds in GitHub Actions without Docker-in-Docker:
+>
+> ```yaml
+> - name: Install & Run Uirapia SARIF Scan
+>   run: |
+>     curl -fsSL https://github.com/fike/uirapia/releases/latest/download/uirapia-v0.1.0-x86_64-unknown-linux-gnu.tar.gz | tar -xz
+>     ./uirapia-v0.1.0-x86_64-unknown-linux-gnu/uirapia scan . --format sarif > uirapia.sarif
+> ```
+> *(Or install via Cargo with `cargo install uirapia` — see [github.com/fike/uirapia](https://github.com/fike/uirapia) and [crates.io/crates/uirapia](https://crates.io/crates/uirapia)).*
+
+---
 
 [Horusec](https://horusec.io/) is a [SAST](https://en.wikipedia.org/wiki/Static_application_security_testing) great DevSecOps tool to use for any pipeline. This is a proof of concept to embed in a Github Action.
 
